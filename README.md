@@ -43,3 +43,4 @@ Don't want to install Python? Download the standalone `PyBox.exe` from the [Rele
    python pybox.py
    ```
 
+If you find this project useful, consider giving it a ⭐!
